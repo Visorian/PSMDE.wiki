@@ -1,4 +1,4 @@
-﻿---
+---
 external help file: PSMDE-help.xml
 Module Name: PSMDE
 online version: https://docs.microsoft.com/en-us/microsoft-365/security/defender-endpoint/get-machine-related-alerts?view=o365-worldwide
@@ -50,6 +50,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
+### PSCustomObject. The Get-MdeMachine function returns a list of or a single PSCustomObject containing the parsed MDE machine alerts.
 ## NOTES
 Author: Jan-Henrik Damaschke
 
