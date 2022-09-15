@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.4.5
+Help Version: 0.5.1
 Locale: en-US
 ---
 
