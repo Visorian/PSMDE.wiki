@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.6.0
+Help Version: 0.7.0
 Locale: en-US
 ---
 
@@ -52,6 +52,9 @@ Retrieves a collection of discovered vulnerabilities related to a given device I
 
 ### [Get-MdeRoles](Get-MdeRoles.md)
 List roles for a given function.
+
+### [Get-MdeSoftware](Get-MdeSoftware.md)
+Retrieves the organization software inventory.
 
 ### [Get-MdeVulnerability](Get-MdeVulnerability.md)
 Retrieves vulnerability information.
