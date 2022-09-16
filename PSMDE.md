@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.7.2
+Help Version: 0.7.3
 Locale: en-US
 ---
 
@@ -55,6 +55,21 @@ List roles for a given function.
 
 ### [Get-MdeSoftware](Get-MdeSoftware.md)
 Retrieves the organization software inventory.
+
+### [Get-MdeSoftwareByFilter](Get-MdeSoftwareByFilter.md)
+Retrieves the organization software inventory by OData filter.
+
+### [Get-MdeSoftwareDistribution](Get-MdeSoftwareDistribution.md)
+Retrieves a list of your organization's software version distribution.
+
+### [Get-MdeSoftwareMachineReferences](Get-MdeSoftwareMachineReferences.md)
+Retrieve a list of device references that has this software installed.
+
+### [Get-MdeSoftwareMissingKbs](Get-MdeSoftwareMissingKbs.md)
+Retrieves missing KBs (security updates) by software ID.
+
+### [Get-MdeSoftwareVulnerability](Get-MdeSoftwareVulnerability.md)
+Retrieve a list of vulnerabilities in the installed software.
 
 ### [Get-MdeVulnerability](Get-MdeVulnerability.md)
 Retrieves vulnerability information.
