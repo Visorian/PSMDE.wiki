@@ -12,9 +12,15 @@ Set the authorization information that is used to get a valid MDE token.
 
 ## SYNTAX
 
+### ServicePrincipal
 ```
-Set-MdeAuthorizationInfo [-tenantId] <String> [-appId] <String> [-appSecret] <String> [-noTokenRefresh]
+Set-MdeAuthorizationInfo -tenantId <String> -appId <String> -appSecret <String> [-noTokenRefresh]
  [<CommonParameters>]
+```
+
+### Token
+```
+Set-MdeAuthorizationInfo -token <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,11 +40,11 @@ Set-MdeAuthorizationInfo -tenantId '00000000-0000-0000-0000-000000000000' -appId
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: ServicePrincipal
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
@@ -49,11 +55,11 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: ServicePrincipal
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
@@ -64,11 +70,11 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: ServicePrincipal
 Aliases:
 
 Required: True
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
@@ -79,13 +85,28 @@ Accept wildcard characters: False
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: ServicePrincipal
 Aliases:
 
 Required: False
 Position: Named
 Default value: False
 Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -token
+Mandatory. You can provide the token directly with this parameter. If used, none of the other parameters can be used.
+
+```yaml
+Type: String
+Parameter Sets: Token
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 

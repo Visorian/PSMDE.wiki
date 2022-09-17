@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.8.0
+Help Version: 0.9.0
 Locale: en-US
 ---
 
@@ -70,6 +70,12 @@ Retrieves missing KBs (security updates) by software ID.
 
 ### [Get-MdeSoftwareVulnerability](Get-MdeSoftwareVulnerability.md)
 Retrieve a list of vulnerabilities in the installed software.
+
+### [Get-MdeUserAlerts](Get-MdeUserAlerts.md)
+Retrieves a collection of alerts related to a given user ID.
+
+### [Get-MdeUserMachines](Get-MdeUserMachines.md)
+Retrieves a collection of devices related to a given user ID.
 
 ### [Get-MdeVulnerability](Get-MdeVulnerability.md)
 Retrieves vulnerability information.
