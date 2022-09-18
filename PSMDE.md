@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.10.0
+Help Version: 0.10.1
 Locale: en-US
 ---
 
@@ -85,6 +85,9 @@ Retrieves a list of all the vulnerabilities affecting the organization per machi
 
 ### [Get-MdeVulnerabilityMachinesByVulnerability](Get-MdeVulnerabilityMachinesByVulnerability)
 Retrieves a list of devices affected by a vulnerability.
+
+### [New-MdeServicePrincipal](New-MdeServicePrincipal)
+Creates a service principal (app registration) for Defender for Endpoint.
 
 ### [Remove-MdeMachineTag](Remove-MdeMachineTag)
 Removes tag to a specific Machine.
