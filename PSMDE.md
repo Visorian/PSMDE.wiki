@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.18.0
+Help Version: 0.19.0
 Locale: en-US
 ---
 
@@ -44,6 +44,9 @@ Retrieves the organizational exposure score.
 ### [Get-MdeMachine](Get-MdeMachine)
 Gets one or multiple machine objects
 
+### [Get-MdeMachineAction](Get-MdeMachineAction)
+Retrieves a collection of or a specific Machine Action by its ID.
+
 ### [Get-MdeMachineAlerts](Get-MdeMachineAlerts)
 Retrieves all Alerts related to a specific device.
 
@@ -55,6 +58,9 @@ Find Machines seen with the requested internal IP in the time range of 15 minute
 
 ### [Get-MdeMachineByTag](Get-MdeMachineByTag)
 Find Machines by Tag.
+
+### [Get-MdeMachineInvestigationPackage](Get-MdeMachineInvestigationPackage)
+Collect investigation package from a device.
 
 ### [Get-MdeMachineLogonUsers](Get-MdeMachineLogonUsers)
 Retrieves a collection of logged on users on a specific device.
@@ -70,6 +76,18 @@ Retrieves a collection of installed software related to a given device ID.
 
 ### [Get-MdeMachineVulnerabilities](Get-MdeMachineVulnerabilities)
 Retrieves a collection of discovered vulnerabilities related to a given device ID.
+
+### [Get-MdeRecommendation](Get-MdeRecommendation)
+Retrieves a single security recommendation by its ID or a list of all security recommendations affecting the organization.
+
+### [Get-MdeRecommendationMachines](Get-MdeRecommendationMachines)
+Retrieves a list of devices associated with the security recommendation.
+
+### [Get-MdeRecommendationSoftware](Get-MdeRecommendationSoftware)
+Retrieves a security recommendation related to a specific software.
+
+### [Get-MdeRecommendationVulnerabilities](Get-MdeRecommendationVulnerabilities)
+Retrieves a list of vulnerabilities associated with the security recommendation.
 
 ### [Get-MdeRemediationTask](Get-MdeRemediationTask)
 Returns information about all or one specified remediation activity.
