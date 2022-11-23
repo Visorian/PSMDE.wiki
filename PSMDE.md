@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.17.0
+Help Version: 0.18.0
 Locale: en-US
 ---
 
@@ -19,6 +19,27 @@ Clears the authorization information that is used to get a valid MDE token.
 
 ### [Get-MdeAuthorizationInfo](Get-MdeAuthorizationInfo)
 Returns the authorization information that is used to get a valid MDE token.
+
+### [Get-MdeBaselineComplianceAssessmentByMachine](Get-MdeBaselineComplianceAssessmentByMachine)
+Returns all security baselines assessments for all devices, on a per-device basis.
+
+### [Get-MdeBaselineComplianceAssessmentExport](Get-MdeBaselineComplianceAssessmentExport)
+Returns one or more links to all security baselines assessments for all devices, on a per-device basis.
+
+### [Get-MdeBaselineConfiguration](Get-MdeBaselineConfiguration)
+Retrieves a list of all the possible security baselines assessment configurations and settings for all the available benchmarks.
+
+### [Get-MdeBaselineProfile](Get-MdeBaselineProfile)
+Retrieves a list of all security baselines assessment profiles created by the organization.
+
+### [Get-MdeConfigurationScore](Get-MdeConfigurationScore)
+Retrieves your Microsoft Secure Score for Devices.
+
+### [Get-MdeExposureScore](Get-MdeExposureScore)
+Retrieves the organizational exposure score.
+
+### [Get-MdeExposureScoreByMachineGroups](Get-MdeExposureScoreByMachineGroups)
+Retrieves the organizational exposure score.
 
 ### [Get-MdeMachine](Get-MdeMachine)
 Gets one or multiple machine objects
@@ -49,6 +70,12 @@ Retrieves a collection of installed software related to a given device ID.
 
 ### [Get-MdeMachineVulnerabilities](Get-MdeMachineVulnerabilities)
 Retrieves a collection of discovered vulnerabilities related to a given device ID.
+
+### [Get-MdeRemediationTask](Get-MdeRemediationTask)
+Returns information about all or one specified remediation activity.
+
+### [Get-MdeRemediationTaskMachines](Get-MdeRemediationTaskMachines)
+Returns information about exposed devices for the specified remediation task.
 
 ### [Get-MdeRoles](Get-MdeRoles)
 List roles for a given function.
