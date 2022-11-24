@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.21.0
+Help Version: 0.22.0
 Locale: en-US
 ---
 
@@ -16,6 +16,18 @@ Adds tag to a specific Machine.
 
 ### [Clear-MdeAuthorizationInfo](Clear-MdeAuthorizationInfo)
 Clears the authorization information that is used to get a valid MDE token.
+
+### [Disable-MdeMachineCodeExecutionRestriction](Disable-MdeMachineCodeExecutionRestriction)
+Restrict execution of all applications on the device except a predefined set.
+
+### [Disable-MdeMachineIsolation](Disable-MdeMachineIsolation)
+Undo isolation of a device.
+
+### [Enable-MdeMachineCodeExecutionRestriction](Enable-MdeMachineCodeExecutionRestriction)
+Restrict execution of all applications on the device except a predefined set.
+
+### [Enable-MdeMachineIsolation](Enable-MdeMachineIsolation)
+Isolates a device from accessing external network.
 
 ### [Get-MdeAuthorizationInfo](Get-MdeAuthorizationInfo)
 Returns the authorization information that is used to get a valid MDE token.
@@ -41,6 +53,9 @@ Retrieves the organizational exposure score.
 ### [Get-MdeExposureScoreByMachineGroups](Get-MdeExposureScoreByMachineGroups)
 Retrieves the organizational exposure score.
 
+### [Get-MdeLiveResponseResult](Get-MdeLiveResponseResult)
+Retrieves a specific live response command result by its index.
+
 ### [Get-MdeMachine](Get-MdeMachine)
 Gets one or multiple machine objects
 
@@ -61,6 +76,9 @@ Find Machines by Tag.
 
 ### [Get-MdeMachineInvestigationPackage](Get-MdeMachineInvestigationPackage)
 Collect investigation package from a device.
+
+### [Get-MdeMachineInvestigationPackageUri](Get-MdeMachineInvestigationPackageUri)
+Get a URI that allows downloading of an Investigation package.
 
 ### [Get-MdeMachineLogonUsers](Get-MdeMachineLogonUsers)
 Retrieves a collection of logged on users on a specific device.
