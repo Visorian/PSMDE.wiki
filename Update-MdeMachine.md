@@ -12,8 +12,19 @@ Updates properties of existing Machine.
 
 ## SYNTAX
 
+### all
 ```
-Update-MdeMachine [-id] <String> [[-tags] <Array>] [[-priority] <String>] [<CommonParameters>]
+Update-MdeMachine -id <String> [-tags <Array>] [-priority <String>] [<CommonParameters>]
+```
+
+### priority
+```
+Update-MdeMachine -id <String> [-priority <String>] [<CommonParameters>]
+```
+
+### tags
+```
+Update-MdeMachine -id <String> [-tags <Array>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -42,7 +53,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
@@ -53,13 +64,13 @@ Accept wildcard characters: False
 
 ```yaml
 Type: Array
-Parameter Sets: (All)
+Parameter Sets: all, tags
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
-Accept pipeline input: True (ByPropertyName, ByValue)
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
@@ -68,13 +79,13 @@ Accept wildcard characters: False
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: all, priority
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: None
-Accept pipeline input: True (ByPropertyName, ByValue)
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
