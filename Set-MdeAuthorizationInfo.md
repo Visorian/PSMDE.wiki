@@ -18,9 +18,19 @@ Set-MdeAuthorizationInfo -tenantId <String> -appId <String> -appSecret <String> 
  [<CommonParameters>]
 ```
 
+### ConfigurationFile
+```
+Set-MdeAuthorizationInfo [-noTokenRefresh] -configurationFile <String> [<CommonParameters>]
+```
+
 ### Token
 ```
 Set-MdeAuthorizationInfo -token <String> [<CommonParameters>]
+```
+
+### EnvironmentVariables
+```
+Set-MdeAuthorizationInfo [-fromEnv] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -85,7 +95,7 @@ Accept wildcard characters: False
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: ServicePrincipal
+Parameter Sets: ServicePrincipal, ConfigurationFile
 Aliases:
 
 Required: False
@@ -101,6 +111,36 @@ Mandatory. You can provide the token directly with this parameter. If used, none
 ```yaml
 Type: String
 Parameter Sets: Token
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -fromEnv
+If this switch is provided, the app registration credentials will be taken from the environment variables "MDE_APP_ID", "MDE_TENANT_ID", "MDE_APP_SECRET"
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: EnvironmentVariables
+Aliases:
+
+Required: True
+Position: Named
+Default value: False
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -configurationFile
+You can provide a JSON parameter file containing the values "mdeAppId","mdeTenantId" and "mdeAppSecret".
+
+```yaml
+Type: String
+Parameter Sets: ConfigurationFile
 Aliases:
 
 Required: True
