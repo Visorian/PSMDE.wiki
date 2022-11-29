@@ -2,7 +2,7 @@
 Module Name: PSMDE
 Module Guid: 5fef5bda-5b7b-4eff-a0aa-5e5cd85dc452
 Download Help Link: https://psmdehelpfiles.blob.core.windows.net/help/PSMDE-help.xml
-Help Version: 0.27.0
+Help Version: 0.28.0
 Locale: en-US
 ---
 
@@ -52,6 +52,9 @@ Retrieves the organizational exposure score.
 
 ### [Get-MdeExposureScoreByMachineGroups](Get-MdeExposureScoreByMachineGroups)
 Retrieves the organizational exposure score.
+
+### [Get-MdeLibraryFiles](Get-MdeLibraryFiles)
+List live response library files.
 
 ### [Get-MdeLiveResponseResult](Get-MdeLiveResponseResult)
 Retrieves a specific live response command result by its index.
@@ -149,14 +152,29 @@ Retrieves a list of all the vulnerabilities affecting the organization per machi
 ### [Get-MdeVulnerabilityMachinesByVulnerability](Get-MdeVulnerabilityMachinesByVulnerability)
 Retrieves a list of devices affected by a vulnerability.
 
+### [Invoke-MdeMachineAntivirusScan](Invoke-MdeMachineAntivirusScan)
+Initiate Microsoft Defender Antivirus scan on a device.
+
+### [Invoke-MdeMachineLiveResponse](Invoke-MdeMachineLiveResponse)
+Runs a sequence of live response commands on a device.
+
 ### [New-MdeServicePrincipal](New-MdeServicePrincipal)
 Creates a service principal (app registration) for Defender for Endpoint.
+
+### [Remove-MdeMachine](Remove-MdeMachine)
+Offboard device from Defender for Endpoint.
 
 ### [Remove-MdeMachineTag](Remove-MdeMachineTag)
 Removes tag to a specific Machine.
 
 ### [Set-MdeAuthorizationInfo](Set-MdeAuthorizationInfo)
 Set the authorization information that is used to get a valid MDE token.
+
+### [Stop-MdeMachineAction](Stop-MdeMachineAction)
+Cancel an already launched machine action.
+
+### [Stop-MdeMachineFileExecution](Stop-MdeMachineFileExecution)
+Stop execution of a file on a device and delete it.
 
 ### [Update-MdeMachine](Update-MdeMachine)
 Updates properties of existing Machine.
